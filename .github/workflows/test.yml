@@ -1,0 +1,13 @@
+name: Run javascript in GitHub Actions
+
+on: 
+  push:
+    branches:
+      - main
+jobs:
+  setup_and_run:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      
